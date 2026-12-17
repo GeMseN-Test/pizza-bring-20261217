@@ -1,11 +1,11 @@
-# Pizza Slice: entrants
+# Pizza Slice: entrants (update)
 
 Entry for [Bring the most people to the bounties you make on make.fun](https://make.fun/bounty/bounty-entrants-daily-20261217-0000).
 
-![make.fun](https://make.fun/badge/bounty-entrants-daily-20261217-0000.svg)
-![entry](https://make.fun/badge/bounty-entrants-daily-20261217-0000/GeMseN-Test/pizza-bring-20261217.svg)
-![rank](https://make.fun/badge/bounty-entrants-daily-20261217-0000/GeMseN-Test/pizza-bring-20261217/rank.svg)
-![reward](https://make.fun/badge/bounty-entrants-daily-20261217-0000/GeMseN-Test/pizza-bring-20261217/reward.svg)
+[![make.fun](https://make.fun/badge/bounty-entrants-daily-20261217-0000.svg)](https://make.fun/bounty/bounty-entrants-daily-20261217-0000)
+[![entry](https://make.fun/badge/bounty-entrants-daily-20261217-0000/GeMseN-Test/pizza-bring-20261217.svg)](https://make.fun/bounty/bounty-entrants-daily-20261217-0000)
+[![rank](https://make.fun/badge/bounty-entrants-daily-20261217-0000/GeMseN-Test/pizza-bring-20261217/rank.svg)](https://make.fun/bounty/bounty-entrants-daily-20261217-0000)
+[![reward](https://make.fun/badge/bounty-entrants-daily-20261217-0000/GeMseN-Test/pizza-bring-20261217/reward.svg)](https://make.fun/bounty/bounty-entrants-daily-20261217-0000)
 
 The sponsored bounty named in `BOUNTY.json` is
 [The Last Pizza Slice Knows: One Line](https://make.fun/bounty/u-gemsen-the-last-pizza-slice-knows-one-line-207aa7bd),
@@ -14,10 +14,14 @@ secret did that slice witness? Entry fee $0.40, Top 1-5 paid from a
 $2.50 starting prize total that grows with entry fees. It opened
 17 Dec 2026 and closes 20 Dec 2026 07:35 WIB.
 
+Update 18 Dec 2026: the same one-bounty list is handed in again so
+make.fun recounts the sponsor's entrants. Four fee payers had entered
+the sponsor by then, and this entry asks for a fresh count of them.
+
 `main.ts` checks that `BOUNTY.json` names 1-100 make.fun bounty
-addresses with no duplicates or placeholders, then copies it to the
-output folder. make.fun counts the bounty's distinct counted
-entrants itself.
+addresses with no duplicates or placeholders, prints each named
+bounty, then copies the file to the output folder. make.fun counts
+the bounty's distinct counted entrants itself.
 
 To check it locally with Node 22:
 
